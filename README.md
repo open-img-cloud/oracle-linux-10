@@ -20,10 +20,10 @@
   <a href="https://github.com/open-img-cloud/oracle-linux-10/issues">Report an issue</a>
 </p>
 
-Oracle Linux 10 cloud image (qcow2) for **OpenStack** and **Proxmox**: Oracle's official
-KVM template, verified, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published.
+Oracle Linux 10 cloud image (qcow2) for **OpenStack** and **Proxmox**: Oracle's official KVM
+template, verified, made ready for both clouds with the same rules as every
+[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested on a
+real OpenStack before it becomes the `latest/` version.
 
 ## At a glance
 
@@ -101,8 +101,8 @@ passwordless `sudo`, IPv6 address and egress.
 ## Notes
 
 - The image declares a 37 GB virtual disk: use a flavor with at least a 40 GB root disk.
-- `qemu-guest-agent` is not added: Oracle's pinned package snapshot does not reliably
-  provide it, so it is left out until the right repository is identified.
+- `qemu-guest-agent` already ships in the upstream image and is left as it is (filesystem
+  freeze for snapshots, IP reporting).
 
 ## How releases happen
 
